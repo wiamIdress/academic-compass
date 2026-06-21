@@ -1,0 +1,14 @@
+{
+  "terminal.integrated.profiles.windows": {
+    "bash-ws-local": {
+      "path": "/bin/bash",
+      "args": [
+        "--rcfile",
+        "${workspaceFolder}/.vscode/.bashrc"
+      ]
+    }
+  },
+  "terminal.integrated.defaultProfile.linux": "bash-ws-local",
+  "terminal.integrated.defaultProfile.windows": "bash-ws-local",
+  "terminal.integrated.defaultProfile.osx": "bash-ws-local"
+}
